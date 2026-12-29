@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curator's Hall — 2D Museum Manager</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Top HUD Bar -->
+    <header id="hud">
+      <div class="hud-brand">
+        <span class="brand-icon">🏛️</span>
+        <h1>Curator's Hall</h1>
+      </div>
+
+      <div class="hud-stats">
+        <div class="stat-pill" title="Cash">
+          <span class="stat-label">Funds</span>
+          <span id="stat-cash" class="stat-value gold">$500</span>
+        </div>
+        <div class="stat-pill" title="Museum Reputation">
+          <span class="stat-label">Reputation</span>
+          <span id="stat-rep" class="stat-value">10 ★</span>
+        </div>
+        <div class="stat-pill" title="Current Visitors">
+          <span class="stat-label">Visitors</span>
+          <span id="stat-visitors" class="stat-value">0</span>
+        </div>
+        <div class="stat-pill" title="Current Day & Time">
+          <span class="stat-label" id="stat-day">Day 1</span>
+          <span id="stat-time" class="stat-value">09:00</span>
+        </div>
+      </div>
+
+      <div class="hud-controls">
+        <button id="btn-pause" class="ctrl-btn" title="Pause">⏸</button>
+        <button id="btn-speed-1" class="ctrl-btn active" title="Normal Speed">1×</button>
+        <button id="btn-speed-2" class="ctrl-btn" title="Fast Speed">2×</button>
+        <button id="btn-hire-cleaner" class="ctrl-btn staff-btn" title="Hire a Cleaner ($120)">
+          🧹 Hire Cleaner ($120)
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Canvas Area -->
+    <main id="game-stage">
+      <div class="canvas-wrapper">
+        <canvas id="museum-canvas" width="960" height="576"></canvas>
+
+        <!-- Toast Notification -->
+        <div id="toast" class="toast hidden"></div>
+
+        <!-- Selected Item Inspector -->
+        <aside id="inspector" class="inspector hidden">
+          <div class="inspector-header">
+            <h3 id="inspector-title">Exhibit</h3>
+            <button id="inspector-close" class="icon-close">✕</button>
+          </div>
+          <p id="inspector-desc" class="inspector-desc"></p>
+          <div class="inspector-meta">
+            <span>Condition: <strong id="inspector-condition">100%</strong></span>
+            <span>Value: <strong id="inspector-value">$10</strong></span>
+          </div>
+          <div class="inspector-actions">
+            <button id="btn-clean-item" class="action-btn primary">Clean ($5)</button>
+            <button id="btn-sell-item" class="action-btn danger">Sell</button>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Bottom Build Toolbar -->
+    <footer id="toolbar">
+      <div class="toolbar-section">
+        <span class="toolbar-label">Exhibits</span>
+        <div id="build-exhibits" class="tool-grid"></div>
+      </div>
+      <div class="toolbar-divider"></div>
+      <div class="toolbar-section">
+        <span class="toolbar-label">Decor & Comfort</span>
+        <div id="build-decor" class="tool-grid"></div>
+      </div>
+      <div class="toolbar-divider"></div>
+      <div class="toolbar-section">
+        <span class="toolbar-label">Tools</span>
+        <div class="tool-grid">
+          <button id="tool-inspect" class="tool-btn active" data-tool="inspect">
+            <span class="tool-icon">🔍</span>
+            <span class="tool-name">Inspect</span>
+            <span class="tool-cost">Select</span>
+          </button>
+          <button id="tool-sell" class="tool-btn" data-tool="sell">
+            <span class="tool-icon">💰</span>
+            <span class="tool-name">Sell</span>
+            <span class="tool-cost">50% back</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts organized into clean modules -->
+  <script src="js/config.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/simulation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
