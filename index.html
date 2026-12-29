@@ -74,6 +74,10 @@
         </div>
         <p class="bonus-banner">🏆 Bonus Unlocked: +$150 Funds</p>
         <button id="btn-complete-continue" class="menu-btn primary small">CONTINUE TO LEVEL 2</button>
+        <div class="modal-btn-row">
+          <button id="btn-complete-restart" class="menu-btn small">RESTART</button>
+          <button id="btn-complete-menu" class="menu-btn exit small">MENU</button>
+        </div>
       </div>
     </div>
 
@@ -112,6 +116,7 @@
       </div>
 
       <div class="hud-controls">
+        <button id="btn-mute" class="ctrl-btn" title="Mute / Unmute Audio">🔊</button>
         <button id="btn-pause" class="ctrl-btn" title="Pause">⏸</button>
         <button id="btn-speed-1" class="ctrl-btn active" title="Normal Speed">1×</button>
         <button id="btn-speed-2" class="ctrl-btn" title="Fast Speed">2×</button>
@@ -190,6 +195,7 @@
 
   <!-- Scripts organized into clean modules -->
   <script src="js/config.js"></script>
+  <script src="js/audio.js"></script>
   <script src="js/renderer.js"></script>
   <script src="js/simulation.js"></script>
   <script src="js/main.js"></script>
