@@ -8,6 +8,42 @@
 </head>
 <body>
   <div id="app">
+    <!-- Main Menu Overlay -->
+    <div id="main-menu" class="menu-overlay">
+      <div class="menu-backdrop"></div>
+      <div class="menu-card">
+        <div class="menu-emblem">🏛️</div>
+        <h1 class="menu-title">MUSEUM MANAGER</h1>
+        <p class="menu-subtitle">Build, curate, and illuminate your grand gallery</p>
+
+        <div id="menu-main-buttons" class="menu-buttons">
+          <button id="btn-menu-play" class="menu-btn primary">PLAY</button>
+          <button id="btn-menu-instructions" class="menu-btn">INSTRUCTIONS</button>
+          <button id="btn-menu-exit" class="menu-btn exit">EXIT</button>
+        </div>
+
+        <!-- Instructions Panel -->
+        <div id="menu-instructions" class="menu-panel hidden">
+          <h2>How to Play</h2>
+          <ul class="instructions-list">
+            <li><strong>Build Exhibits:</strong> Pick an exhibit from the bottom toolbar and click any empty marble tile to place it.</li>
+            <li><strong>Earn Funds:</strong> Visitors automatically enter, admire exhibits, and leave donations based on value and condition.</li>
+            <li><strong>Maintain & Clean:</strong> Exhibits gather dust over time. Click one with <em>Inspect</em> to clean it, or hire a <em>Cleaner</em> to do it automatically.</li>
+            <li><strong>Boost Reputation:</strong> Add plants, benches, and velvet ropes to attract even more visitors.</li>
+            <li><strong>Controls:</strong> Use Pause / 1× / 2× in the top bar to control time.</li>
+          </ul>
+          <button id="btn-instructions-back" class="menu-btn primary small">BACK</button>
+        </div>
+
+        <!-- Exit Panel -->
+        <div id="menu-exit-panel" class="menu-panel hidden">
+          <h2>Thanks for Visiting!</h2>
+          <p class="exit-message">You can safely close this browser tab, or return to manage your museum.</p>
+          <button id="btn-exit-back" class="menu-btn primary small">RETURN TO MENU</button>
+        </div>
+      </div>
+    </div>
+
     <!-- Top HUD Bar -->
     <header id="hud">
       <div class="hud-brand">
