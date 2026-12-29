@@ -44,6 +44,17 @@
       </div>
     </div>
 
+    <!-- Level Briefing Modal -->
+    <div id="level-briefing" class="menu-overlay hidden">
+      <div class="menu-card briefing-card">
+        <div class="level-badge" id="briefing-badge">LEVEL 1 · TRAINING</div>
+        <h2 id="briefing-title" class="briefing-title">Welcome, Curator!</h2>
+        <p id="briefing-subtitle" class="menu-subtitle">Complete these goals to unlock the next level</p>
+        <ul id="briefing-objectives" class="instructions-list"></ul>
+        <button id="btn-start-level" class="menu-btn primary small">START LEVEL</button>
+      </div>
+    </div>
+
     <!-- Top HUD Bar -->
     <header id="hud">
       <div class="hud-brand">
@@ -91,8 +102,11 @@
     <!-- Level & Objective Info Strip -->
     <div id="objective-bar">
       <span id="stat-level" class="level-badge">LEVEL 1</span>
-      <span id="stat-objective" class="objective-text">Objective: Reach 250 Score & 75% Satisfaction</span>
-      <span id="stat-objective-progress" class="objective-progress">0 / 250 pts</span>
+      <span id="stat-objective" class="objective-text">Objective: Reach 150 Score & 60% Satisfaction</span>
+      <div class="progress-wrap">
+        <div id="objective-progress-fill" class="progress-fill" style="width: 0%"></div>
+      </div>
+      <span id="stat-objective-progress" class="objective-progress">0 / 150 pts</span>
     </div>
 
     <!-- Main Canvas Area -->
